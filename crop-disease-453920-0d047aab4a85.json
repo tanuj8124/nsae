@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "crop-disease-453920",
+  "private_key_id": "0d047aab4a85d872740de7c75066642fbccfbb02",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDBh+j3BfdvpGmS\nHq9J9fqjZRAmU5a75xoqc18vKarTheC9f30ConYfDxoBcPqeeOz8a6Xg8nUifb6Y\nIS02+/1oNJ4IQhKZAtbzc4t1EalbJ01fpreEcyOBiQqiY87u03h90r1oF++Ljt7x\nS3VvYr3HQ7bW8uS/jxwuqMMbfBvFgDTtbwUwQX1JIPRY2cN+2kLXTZ5MPGlCS++R\nnu0sB+3ns1RsREuHohjEmTg/WvTW4HAoVL/4wN0eRXGNX4TTMiPzEcGGsWEhpb6Z\n7NlVTGeUd7Ia71tyhfzjXR2HGnJ8QWtYJ9pOu23RnurJSghW1gdC8dklAsomMwu5\nVa1hTmL5AgMBAAECggEABYLbl4uXU7nxP4X0F1rOgdrsdO+eMXi9L2PfRupB47m9\nJXRVFg8+5ndGq1oWlE73WQsD5iYiv7d9kcWRwljhIGJYNOi/G2r1Pf6mjuVwptMq\n55w0Khd2dZdrwrsCzx0H95WkixYcaO4J1gIAZKpsOFmVV5AYQ3FoO8Fr+J3ws1pH\nZwg1gYVZ/aZ+uI53BIdKT0tvY7luO0QLteI6anYw/EwmOA1SOok+hr/w2q6yr0NA\n0nh4+urf2piO0FTVQYzOPQ8AGoo8rKklymFBBa150P0pe/RmiGd07ZK/ZyepEiz1\nabu0nojaib6cTxnZzPMoEYG7xWYTpq9WamHnxlZnMQKBgQDoo2xZ6fpwNner7hxy\no+tUi5uEHiKSXbm3EcMgmDBHOuzeDA/KfbWQJXLzbWTUEF5PuNwEd8UilKM56wF6\naovbBOJWopMuphldljtcI8bqDNQY3/gJOe8K9Xp049Hd/GnuI6E3qFNtWasxiB7w\nPoyNIVu4N4T+c2g5wYdqF9c98QKBgQDU9yCG531OWrTMy+Y2BavNaiGP76fp/WDN\ndvrAuepTLf5//u8wU+zm/ukNvxlb6xzdu/SDO7txuiE6BXbZzbrfT4gyK9nyx+5T\nSDz1hLcv1sz/xxzoV0KUZdQHzrTW47WM0+VdtMLspq8UZHZLTc53jdLs81eNd5fm\nJz7aO4kNiQKBgQDF6jqE6BzqmDwJZiKHmVLc84STyrtowBn+WDskILV58/SOF77b\na0Uq4+E+nYOZMm+57TApEOgCumd/H6J7Tee7phUU1WzX0/FigCvyAHH6rn1GyEwR\nNVtbfGn4xdTGwTYxpdhDLI4FSrLtCbwgcWZLruSD/Z/EhdRWxoF4zd2NUQKBgDKT\nbfobx7pv+DgaxFVYC3EBH29bbvk232JsOyjB/lA6wBINrShBBiXlq9tD4vXdZEGU\nfYEdEmrz1Sg+W/dl0FdwP9wKZfwuVv8YTMHR/t8xmAW2d7sF3h34AN7JzFCsS1Vi\njTovz4r8GuAw65b+p2XlHI6BS+2g1UYnU9noAahhAoGAfnMaAikNS3p7YUlsgFbY\n4d/H8OGQMLPHhTfa+YCHkEWAVafIHY00TXkOubC9NCEZoeD5/3pKiKPEtkNFi1XZ\nF/QEyYDocqfxXWv2RMg5a7G74R9AULLJE1kwEtDmLA7JLoKamsPFudJm39sjUkFT\nYBXtK59DaQ8ZqCAYZaG1r8E=\n-----END PRIVATE KEY-----\n",
+  "client_email": "test-198@crop-disease-453920.iam.gserviceaccount.com",
+  "client_id": "104062725220538550290",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/test-198%40crop-disease-453920.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
